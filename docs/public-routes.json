@@ -1,0 +1,55 @@
+{
+  "checked_at": "2026-12-16T18:22:12.9817643+08:00",
+  "base_url": "https://u661606-dlwqfl5ioxfqglmujtouiddeu2wxkvr9-7966e824316e.weste.seetacloud.com:8443",
+  "routes": {
+    "/": {
+      "status": 200,
+      "content_type": [
+        "text/html; charset=utf-8"
+      ],
+      "bytes": 8751
+    },
+    "/asr": {
+      "status": 200,
+      "content_type": [
+        "text/html; charset=utf-8"
+      ],
+      "bytes": 8751
+    },
+    "/train": {
+      "status": 200,
+      "content_type": [
+        "text/html; charset=utf-8"
+      ],
+      "bytes": 91278
+    },
+    "/api/health": {
+      "status": 200,
+      "content_type": [
+        "application/json"
+      ],
+      "bytes": 173
+    },
+    "/api/jobs": {
+      "status": 200,
+      "content_type": [
+        "application/json"
+      ],
+      "bytes": 3588
+    },
+    "/docs": {
+      "status": 200,
+      "content_type": [
+        "text/html; charset=utf-8"
+      ],
+      "bytes": 943
+    },
+    "/train/config": {
+      "status": 200,
+      "content_type": [
+        "application/json"
+      ],
+      "bytes": 67044
+    }
+  }
+}

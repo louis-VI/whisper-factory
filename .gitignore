@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+outputs/
+logs/
+uploads/
+artifacts/
+*.pid
+Miniconda3-latest-Linux-x86_64.sh

@@ -1,0 +1,19 @@
+{
+  "backend": "faster-whisper",
+  "device": "cuda",
+  "audio_seconds": 1800.0,
+  "audio_bytes": 57600044,
+  "total_chunks": 63,
+  "segment_events": 63,
+  "first_segment_seconds": 13.992,
+  "total_seconds": 45.286,
+  "real_time_factor": 0.025159,
+  "text_characters": 17767,
+  "request_id": "8e009e13bc9f493b996809d2f46d1a19",
+  "event_counts": {
+    "start": 1,
+    "segment": 63,
+    "done": 1,
+    "error": 0
+  }
+}

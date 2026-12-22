@@ -1,0 +1,97 @@
+{
+  "root_content_type": "text/html; charset=utf-8",
+  "root_original_asr": true,
+  "train_page_status": 200,
+  "asr_page_status": 200,
+  "unauthorized_status": 401,
+  "health": {
+    "status": "ready",
+    "device": "cuda",
+    "gpu_name": "NVIDIA RTX 6000D",
+    "backend": "faster-whisper",
+    "runtime_model": "/dev/shm/asr-models/court-final-ct2",
+    "model": "/root/model/ug-whisper-test-train/court_final",
+    "model_safetensors_sha256": "ae43df2d012243c5bba7b3c63440554320c111bcdcb8ae09aafaf1b7ea0213f1",
+    "transcription_count": 0,
+    "max_audio_seconds": 1800.0,
+    "max_upload_bytes": 536870912,
+    "chunk_seconds": 30.0,
+    "overlap_seconds": 1.0,
+    "streaming_endpoint": "/v1/transcribe/stream"
+  },
+  "transcription": {
+    "request_id": "8ea8c7d0d8dd47b3b0b6d8b31c83f611",
+    "text": "ئالدام چۇقى چېتىشلىقنى ميارت مىليون يۈئەن مەبلەغنى جىددىي توختاتتى بۇ بىر قاتا سانلارنىڭ ئالقىسىغا تۈمەنلىگەن ئايلىلەرنىڭ مال مۈلۈك زىيىنىدىن ساقلىنىپ،",
+    "raw_latin_text": "aldam chuqi chétishliqni myart milyon yüen mebleghni jiddiy toxtatti bu bir qata sanlarning alqisigha tümenligen aylilerning mal mülük ziyinidin saqlinip,",
+    "output_script": "arabic",
+    "audio_duration_seconds": 12.016,
+    "processing_seconds": 0.614087,
+    "decoding": {
+      "num_beams": 5,
+      "no_repeat_ngram_size": 4,
+      "max_length": 225,
+      "language": "uzbek",
+      "task": "transcribe",
+      "backend": "faster-whisper"
+    },
+    "model_safetensors_sha256": "ae43df2d012243c5bba7b3c63440554320c111bcdcb8ae09aafaf1b7ea0213f1",
+    "segments": [
+      {
+        "type": "segment",
+        "request_id": "8ea8c7d0d8dd47b3b0b6d8b31c83f611",
+        "sequence": 1,
+        "total_chunks": 1,
+        "start_seconds": 0.0,
+        "end_seconds": 12.016,
+        "text": "ئالدام چۇقى چېتىشلىقنى ميارت مىليون يۈئەن مەبلەغنى جىددىي توختاتتى بۇ بىر قاتا سانلارنىڭ ئالقىسىغا تۈمەنلىگەن ئايلىلەرنىڭ مال مۈلۈك زىيىنىدىن ساقلىنىپ،",
+        "raw_latin_text": "aldam chuqi chétishliqni myart milyon yüen mebleghni jiddiy toxtatti bu bir qata sanlarning alqisigha tümenligen aylilerning mal mülük ziyinidin saqlinip,",
+        "combined_text": "ئالدام چۇقى چېتىشلىقنى ميارت مىليون يۈئەن مەبلەغنى جىددىي توختاتتى بۇ بىر قاتا سانلارنىڭ ئالقىسىغا تۈمەنلىگەن ئايلىلەرنىڭ مال مۈلۈك زىيىنىدىن ساقلىنىپ،",
+        "combined_raw_latin_text": "aldam chuqi chétishliqni myart milyon yüen mebleghni jiddiy toxtatti bu bir qata sanlarning alqisigha tümenligen aylilerning mal mülük ziyinidin saqlinip,",
+        "processing_seconds": 0.613814,
+        "progress": 1.0
+      }
+    ],
+    "total_chunks": 1,
+    "original_filename": "legal-0090bb5b19a9097e8c24.wav"
+  },
+  "stream_event_types": [
+    "start",
+    "segment",
+    "done"
+  ],
+  "stream_done": {
+    "type": "done",
+    "request_id": "b6db10c392274f91847b9926644f5260",
+    "text": "ئالدام چۇقى چېتىشلىقنى ميارت مىليون يۈئەن مەبلەغنى جىددىي توختاتتى بۇ بىر قاتا سانلارنىڭ ئالقىسىغا تۈمەنلىگەن ئايلىلەرنىڭ مال مۈلۈك زىيىنىدىن ساقلىنىپ،",
+    "raw_latin_text": "aldam chuqi chétishliqni myart milyon yüen mebleghni jiddiy toxtatti bu bir qata sanlarning alqisigha tümenligen aylilerning mal mülük ziyinidin saqlinip,",
+    "output_script": "arabic",
+    "audio_duration_seconds": 12.016,
+    "processing_seconds": 0.246125,
+    "decoding": {
+      "num_beams": 5,
+      "no_repeat_ngram_size": 4,
+      "max_length": 225,
+      "language": "uzbek",
+      "task": "transcribe",
+      "backend": "faster-whisper"
+    },
+    "model_safetensors_sha256": "ae43df2d012243c5bba7b3c63440554320c111bcdcb8ae09aafaf1b7ea0213f1",
+    "segments": [
+      {
+        "type": "segment",
+        "request_id": "b6db10c392274f91847b9926644f5260",
+        "sequence": 1,
+        "total_chunks": 1,
+        "start_seconds": 0.0,
+        "end_seconds": 12.016,
+        "text": "ئالدام چۇقى چېتىشلىقنى ميارت مىليون يۈئەن مەبلەغنى جىددىي توختاتتى بۇ بىر قاتا سانلارنىڭ ئالقىسىغا تۈمەنلىگەن ئايلىلەرنىڭ مال مۈلۈك زىيىنىدىن ساقلىنىپ،",
+        "raw_latin_text": "aldam chuqi chétishliqni myart milyon yüen mebleghni jiddiy toxtatti bu bir qata sanlarning alqisigha tümenligen aylilerning mal mülük ziyinidin saqlinip,",
+        "combined_text": "ئالدام چۇقى چېتىشلىقنى ميارت مىليون يۈئەن مەبلەغنى جىددىي توختاتتى بۇ بىر قاتا سانلارنىڭ ئالقىسىغا تۈمەنلىگەن ئايلىلەرنىڭ مال مۈلۈك زىيىنىدىن ساقلىنىپ،",
+        "combined_raw_latin_text": "aldam chuqi chétishliqni myart milyon yüen mebleghni jiddiy toxtatti bu bir qata sanlarning alqisigha tümenligen aylilerning mal mülük ziyinidin saqlinip,",
+        "processing_seconds": 0.244853,
+        "progress": 1.0
+      }
+    ],
+    "total_chunks": 1
+  }
+}

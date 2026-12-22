@@ -1,0 +1,5 @@
+--index-url https://download.pytorch.org/whl/cu126
+# 注意：RTX 4060 Ti / 4090 为 sm_89（Ada）架构，PyTorch 官方 cu128 wheel 未包含 sm_89 内核，
+# 必须使用 cu126 构建；驱动 CUDA 13.x 向下兼容 CUDA 12.6 运行时。
+torch==2.7.1+cu126
+torchvision==0.22.1+cu126
